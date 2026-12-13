@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Generated data
+*.faiss
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# OS files
+.DS_Store

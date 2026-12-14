@@ -105,7 +105,7 @@ documind-ai/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pj669193-cyber/documind-ai.git
 cd documind-ai
 ```
 
